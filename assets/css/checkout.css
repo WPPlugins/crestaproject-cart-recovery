@@ -1,0 +1,30 @@
+/*
+ * CrestaProject Cart Recovery — privacy notice and consent checkbox under the email field of the checkout.
+ *
+ * Small and quiet. In the Checkout block it matches the "checking out as a guest" line of
+ * WooCommerce (same size and spacing); in the classic checkout it takes the theme's small text.
+ */
+
+.cresta-cr-notice {
+	margin: 0.5em 0 0;
+	font-size: 0.8125em;
+	line-height: 1.5;
+}
+
+.wp-block-woocommerce-checkout .cresta-cr-notice {
+	margin: 4px 0 0;
+	font-size: var(--wp--preset--font-size--small, 14px);
+	line-height: 1.4;
+}
+
+.cresta-cr-notice .cresta-cr-forget {
+	white-space: nowrap;
+}
+
+.wc-block-components-checkbox.cresta-cr-optin {
+	margin-top: 12px;
+}
+
+p.cresta-cr-optin label {
+	font-size: 0.875em;
+}

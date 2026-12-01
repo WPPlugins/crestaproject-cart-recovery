@@ -1,0 +1,326 @@
+/*
+ * Cresta Hub — the page of the "Cresta" menu: the Cresta plugins installed, and the license keys
+ * of their PRO add-ons.
+ *
+ * Built on the WordPress admin styles; the main colour follows the admin colour scheme.
+ */
+
+.cresta-hub {
+	--cresta-hub-accent: var(--wp-admin-theme-color, #2271b1);
+	--cresta-hub-accent-soft: color-mix(in srgb, var(--cresta-hub-accent) 9%, #fff);
+	--cresta-hub-brand: #4f4f4f;
+	--cresta-hub-line: #dcdcde;
+	--cresta-hub-muted: #646970;
+	--cresta-hub-radius: 8px;
+}
+
+/* Header: the CrestaProject logo and the tabs. */
+.cresta-hub__header {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 20px;
+	align-items: center;
+	margin: 12px 0 18px;
+	padding: 10px 14px;
+	border: 1px solid var(--cresta-hub-line);
+	border-radius: var(--cresta-hub-radius);
+	background: #fff;
+}
+
+.cresta-hub__home {
+	display: inline-flex;
+	gap: 8px;
+	align-items: center;
+	border-radius: 6px;
+	text-decoration: none;
+}
+
+.cresta-hub__home:focus {
+	outline: 2px solid transparent;
+	box-shadow: 0 0 0 2px var(--cresta-hub-accent);
+}
+
+.cresta-hub__home:hover .cresta-hub__brand {
+	color: var(--cresta-hub-accent);
+}
+
+.cresta-hub__logo {
+	display: inline-flex;
+	color: var(--cresta-hub-brand);
+}
+
+.cresta-hub__logo svg {
+	width: 32px;
+	height: 32px;
+}
+
+.cresta-hub__brand {
+	color: #1d2327;
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.cresta-hub__tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.cresta-hub__tabs a {
+	display: inline-flex;
+	gap: 6px;
+	align-items: center;
+	padding: 6px 10px;
+	border-radius: 6px;
+	color: #50575e;
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.cresta-hub__tabs a:hover {
+	background: #f6f7f7;
+	color: #1d2327;
+}
+
+.cresta-hub__tabs a.is-current {
+	background: var(--cresta-hub-accent-soft);
+	color: var(--cresta-hub-accent);
+}
+
+.cresta-hub__tabs a:focus {
+	outline: 2px solid transparent;
+	box-shadow: 0 0 0 2px var(--cresta-hub-accent);
+}
+
+.cresta-hub__count {
+	min-width: 18px;
+	padding: 0 6px;
+	border-radius: 999px;
+	background: var(--cresta-hub-accent);
+	color: #fff;
+	font-size: 11px;
+	line-height: 18px;
+	text-align: center;
+}
+
+.cresta-hub__intro {
+	max-width: 640px;
+	color: var(--cresta-hub-muted);
+}
+
+/* Plugins. */
+.cresta-hub__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 16px;
+	max-width: 1200px;
+	margin: 16px 0 0;
+}
+
+.cresta-hub__card {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	margin: 0;
+	padding: 20px;
+	border: 1px solid var(--cresta-hub-line);
+	border-radius: var(--cresta-hub-radius);
+	background: #fff;
+}
+
+.cresta-hub__top {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+}
+
+.cresta-hub__icon {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	border-radius: var(--cresta-hub-radius);
+	background: var(--cresta-hub-accent-soft);
+	color: var(--cresta-hub-accent);
+}
+
+.cresta-hub__icon svg {
+	width: 26px;
+	height: 26px;
+}
+
+.cresta-hub__card.is-inactive .cresta-hub__icon {
+	background: #f0f0f1;
+	color: var(--cresta-hub-muted);
+}
+
+.cresta-hub__name {
+	flex: 1;
+	min-width: 0;
+}
+
+.cresta-hub__name h2 {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	align-items: center;
+	margin: 0;
+	font-size: 15px;
+	line-height: 1.3;
+}
+
+/* Badge of the PRO add-on installed. */
+.cresta-hub__pro {
+	padding: 1px 7px;
+	border-radius: 4px;
+	background: var(--cresta-hub-brand);
+	color: #fff;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	line-height: 16px;
+}
+
+.cresta-hub__pro.is-inactive {
+	background: #dcdcde;
+	color: #50575e;
+}
+
+/* Version and license, under the name. */
+.cresta-hub__meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 10px;
+	align-items: center;
+	margin-top: 4px;
+}
+
+.cresta-hub__version {
+	color: var(--cresta-hub-muted);
+	font-size: 12px;
+}
+
+.cresta-hub__status {
+	display: inline-flex;
+	gap: 6px;
+	align-items: center;
+	padding: 2px 10px;
+	border-radius: 999px;
+	background: #f0f0f1;
+	color: #50575e;
+	font-size: 12px;
+	line-height: 20px;
+	white-space: nowrap;
+}
+
+.cresta-hub__status::before {
+	content: "";
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: currentColor;
+}
+
+.cresta-hub__status--active {
+	background: #d8f3dd;
+	color: #0b5c1c;
+}
+
+.cresta-hub__status--warning {
+	background: #fcecd2;
+	color: #7a4100;
+}
+
+.cresta-hub__status--error {
+	background: #fbe1e1;
+	color: #8a1f1f;
+}
+
+/* The license pill of a box leads to its key in the Licenses tab. */
+a.cresta-hub__status {
+	text-decoration: none;
+}
+
+a.cresta-hub__status:hover {
+	box-shadow: inset 0 0 0 1px currentColor;
+	color: inherit;
+}
+
+a.cresta-hub__status--active:hover {
+	color: #0b5c1c;
+}
+
+a.cresta-hub__status--warning:hover {
+	color: #7a4100;
+}
+
+a.cresta-hub__status--error:hover {
+	color: #8a1f1f;
+}
+
+a.cresta-hub__status:focus {
+	outline: 2px solid transparent;
+	box-shadow: 0 0 0 2px var(--cresta-hub-accent);
+}
+
+.cresta-hub__description {
+	flex: 1;
+	margin: 0;
+	color: #3c434a;
+}
+
+.cresta-hub__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.cresta-hub__hint {
+	color: var(--cresta-hub-muted);
+	font-size: 12px;
+}
+
+/* Licenses: one box per PRO add-on, with the form it prints. */
+.cresta-hub__licenses {
+	display: grid;
+	gap: 16px;
+	max-width: 760px;
+	margin-top: 16px;
+}
+
+.cresta-hub__license {
+	padding: 20px 24px;
+	border: 1px solid var(--cresta-hub-line);
+	border-radius: var(--cresta-hub-radius);
+	background: #fff;
+}
+
+.cresta-hub__license-head {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: center;
+	margin-bottom: 12px;
+}
+
+.cresta-hub__license-head h2 {
+	margin: 0;
+	font-size: 15px;
+}
+
+.cresta-hub__license-body .form-table {
+	margin-top: 0;
+}
+
+.cresta-hub__license-body .form-table th,
+.cresta-hub__license-body .form-table td {
+	padding-top: 8px;
+	padding-bottom: 8px;
+}
+
+.cresta-hub__license-body .notice {
+	margin: 0 0 12px;
+}

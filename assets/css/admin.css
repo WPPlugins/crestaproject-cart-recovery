@@ -1,0 +1,1225 @@
+/*
+ * CrestaProject Cart Recovery — admin screens: header bar, empty states, indicators, list and card of the carts.
+ *
+ * Built on the WordPress admin styles, like Cresta Smart Sell. The main colour follows the admin
+ * colour scheme of the user (--wp-admin-theme-color), so the screen matches the WordPress buttons.
+ */
+
+.cresta-cr {
+	--cresta-cr-accent: var(--wp-admin-theme-color, #2271b1);
+	--cresta-cr-accent-soft: color-mix(in srgb, var(--cresta-cr-accent) 9%, #fff);
+	--cresta-cr-line: #dcdcde;
+	--cresta-cr-muted: #646970;
+	--cresta-cr-radius: 8px;
+	container-type: inline-size;
+}
+
+.cresta-cr [hidden] {
+	display: none !important;
+}
+
+/* Icons: a tinted tile with the drawing in the main colour. */
+.cresta-cr-icon,
+.cresta-cr-header__logo {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border-radius: var(--cresta-cr-radius);
+	background: var(--cresta-cr-accent-soft);
+	color: var(--cresta-cr-accent);
+}
+
+.cresta-cr-icon--large {
+	width: 48px;
+	height: 48px;
+}
+
+.cresta-cr-icon--large .cresta-cr-svg {
+	width: 26px;
+	height: 26px;
+}
+
+/* Header bar, on top of every view. */
+.cresta-cr-header {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 20px;
+	align-items: center;
+	margin: 12px 0 18px;
+	padding: 10px 14px;
+	border: 1px solid var(--cresta-cr-line);
+	border-radius: var(--cresta-cr-radius);
+	background: #fff;
+}
+
+.cresta-cr-header__brand {
+	display: inline-flex;
+	gap: 10px;
+	align-items: center;
+	color: #1d2327;
+	font-size: 15px;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.cresta-cr-header__brand:hover,
+.cresta-cr-header__brand:focus {
+	color: #1d2327;
+}
+
+/* Name, edition and the link to the Pro, as in the builder of Cresta Checkout. */
+.cresta-cr-header__side {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.cresta-cr-edition {
+	padding: 2px 6px;
+	border: 1px solid #e5e7eb;
+	border-radius: 5px;
+	background: #f3f4f6;
+	color: #6b7280;
+	font-size: 10.5px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	line-height: 1.3;
+}
+
+.cresta-cr-edition--pro {
+	border-color: #fcd34d;
+	background: #fef3c7;
+	color: #92400e;
+}
+
+.cresta-cr-upgrade {
+	display: inline-flex;
+	gap: 5px;
+	box-sizing: border-box;
+	align-items: center;
+	height: 26px;
+	padding: 0 10px;
+	border: 1px solid #fcd34d;
+	border-radius: 999px;
+	background: #fef3c7;
+	color: #92400e;
+	font-size: 12px;
+	font-weight: 600;
+	text-decoration: none;
+	transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.cresta-cr-upgrade:hover,
+.cresta-cr-upgrade:focus {
+	border-color: #f59e0b;
+	background: #fde68a;
+	color: #78350f;
+}
+
+.cresta-cr-upgrade .cresta-cr-svg {
+	flex: none;
+	width: 14px;
+	height: 14px;
+	color: #d97706;
+}
+
+.cresta-cr-header__nav {
+	display: flex;
+	flex: 1;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.cresta-cr-header__nav a {
+	padding: 6px 10px;
+	border-radius: 6px;
+	color: #50575e;
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.cresta-cr-header__nav a:hover {
+	background: #f6f7f7;
+	color: #1d2327;
+}
+
+.cresta-cr-header__nav a.is-current {
+	background: var(--cresta-cr-accent-soft);
+	color: var(--cresta-cr-accent);
+}
+
+.cresta-cr-header a:focus {
+	outline: 2px solid transparent;
+	box-shadow: 0 0 0 2px var(--cresta-cr-accent);
+}
+
+/* Empty state of a view. */
+.cresta-cr-empty {
+	max-width: 520px;
+	margin: 24px 0;
+	padding: 32px 28px;
+	border: 1px solid var(--cresta-cr-line);
+	border-radius: var(--cresta-cr-radius);
+	background: #fff;
+	text-align: center;
+}
+
+.cresta-cr-empty h2 {
+	margin: 14px 0 6px;
+	font-size: 16px;
+}
+
+.cresta-cr-empty p {
+	margin: 0;
+	color: var(--cresta-cr-muted);
+}
+
+.cresta-cr-muted {
+	display: block;
+	color: var(--cresta-cr-muted);
+	font-size: 12px;
+}
+
+/* State pills, in the list and on the card. */
+.cresta-cr-status {
+	display: inline-flex;
+	gap: 6px;
+	align-items: center;
+	padding: 2px 10px;
+	border-radius: 999px;
+	background: #f0f0f1;
+	color: #50575e;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 20px;
+	white-space: nowrap;
+	vertical-align: middle;
+}
+
+.cresta-cr-status::before {
+	content: "";
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: currentColor;
+}
+
+.cresta-cr-status--active {
+	background: #dfeafb;
+	color: #0a4b8c;
+}
+
+.cresta-cr-status--abandoned,
+.cresta-cr-status--recovering {
+	background: #fcecd2;
+	color: #7a4100;
+}
+
+.cresta-cr-status--recovered {
+	background: #d8f3dd;
+	color: #0b5c1c;
+}
+
+.cresta-cr-status--returned {
+	background: #e7f2ea;
+	color: #2f5e3a;
+}
+
+.cresta-cr-status--unpaid,
+.cresta-cr-status--lost {
+	background: #fbe1e1;
+	color: #8a1f1f;
+}
+
+/* Period and indicators, above the list. */
+.cresta-cr-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 16px;
+	align-items: center;
+	margin: 14px 0 10px;
+}
+
+.cresta-cr-toolbar .cresta-cr-muted {
+	display: inline;
+}
+
+.cresta-cr-periods {
+	display: inline-flex;
+	flex-wrap: wrap;
+	padding: 3px;
+	border: 1px solid var(--cresta-cr-line);
+	border-radius: var(--cresta-cr-radius);
+	background: #fff;
+}
+
+.cresta-cr-periods a {
+	padding: 4px 10px;
+	border-radius: 6px;
+	color: #50575e;
+	text-decoration: none;
+}
+
+.cresta-cr-periods a:hover {
+	color: #1d2327;
+}
+
+.cresta-cr-periods a.is-current {
+	background: var(--cresta-cr-accent-soft);
+	color: var(--cresta-cr-accent);
+	font-weight: 600;
+}
+
+.cresta-cr-periods a:focus {
+	outline: 2px solid transparent;
+	box-shadow: 0 0 0 2px var(--cresta-cr-accent);
+}
+
+.cresta-cr-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+	gap: 12px;
+	margin: 0 0 18px;
+	padding: 0;
+	list-style: none;
+}
+
+.cresta-cr-stat {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	margin: 0;
+	padding: 14px 16px;
+	border: 1px solid var(--cresta-cr-line);
+	border-radius: var(--cresta-cr-radius);
+	background: #fff;
+}
+
+.cresta-cr-stat--main {
+	border-color: color-mix(in srgb, var(--cresta-cr-accent) 35%, #fff);
+	background: var(--cresta-cr-accent-soft);
+}
+
+.cresta-cr-stat__label {
+	color: #50575e;
+	font-weight: 500;
+}
+
+.cresta-cr-stat__value {
+	color: #1d2327;
+	font-size: 24px;
+	line-height: 1.3;
+	font-variant-numeric: tabular-nums;
+}
+
+.cresta-cr-stat__hint {
+	color: var(--cresta-cr-muted);
+	font-size: 12px;
+}
+
+/* List. */
+.cresta-cr .wp-list-table {
+	border-color: var(--cresta-cr-line);
+}
+
+.cresta-cr .column-customer {
+	width: 28%;
+}
+
+.cresta-cr .column-customer .row-title {
+	overflow-wrap: anywhere;
+}
+
+.cresta-cr .column-total,
+.cresta-cr .column-activity {
+	width: 110px;
+}
+
+.cresta-cr .column-status {
+	width: 140px;
+}
+
+.cresta-cr .column-next {
+	width: 170px;
+}
+
+/* Card of a cart: panels on the left, side box on the right. */
+.cresta-cr-back {
+	margin: 0 0 4px;
+}
+
+.cresta-cr-back a {
+	text-decoration: none;
+}
+
+.cresta-cr-card-title {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: center;
+}
+
+.cresta-cr-card {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 300px;
+	gap: 20px;
+	align-items: start;
+	margin-top: 12px;
+}
+
+.cresta-cr-card__main {
+	min-width: 0;
+}
+
+.cresta-cr-card__side {
+	position: sticky;
+	top: 48px;
+}
+
+.cresta-cr-panel,
+.cresta-cr-side {
+	margin: 0 0 16px;
+	padding: 18px 22px;
+	border: 1px solid var(--cresta-cr-line);
+	border-radius: var(--cresta-cr-radius);
+	background: #fff;
+}
+
+.cresta-cr-panel h2 {
+	margin: 0 0 12px;
+	font-size: 14px;
+}
+
+.cresta-cr-lines {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.cresta-cr-lines td,
+.cresta-cr-lines th {
+	padding: 8px 6px;
+	border-top: 1px solid #f0f0f1;
+	text-align: left;
+	vertical-align: middle;
+}
+
+.cresta-cr-lines tbody tr:first-child td {
+	border-top: 0;
+}
+
+.cresta-cr-lines tfoot th,
+.cresta-cr-lines tfoot td {
+	border-top: 1px solid var(--cresta-cr-line);
+	font-weight: 600;
+}
+
+.cresta-cr-lines__image {
+	width: 40px;
+}
+
+.cresta-cr-lines__image img {
+	display: block;
+	width: 40px;
+	height: 40px;
+	border-radius: 4px;
+	object-fit: cover;
+}
+
+.cresta-cr-lines__qty {
+	width: 60px;
+	color: #50575e;
+	white-space: nowrap;
+}
+
+.cresta-cr .cresta-cr-lines__price {
+	width: 110px;
+	text-align: right;
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+}
+
+.cresta-cr-details {
+	display: grid;
+	grid-template-columns: minmax(110px, max-content) minmax(0, 1fr);
+	gap: 6px 16px;
+	margin: 0;
+}
+
+.cresta-cr-details dt {
+	color: #50575e;
+}
+
+.cresta-cr-details dd {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+/* History: a line with a dot for each event. */
+.cresta-cr-timeline {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.cresta-cr-timeline__item {
+	position: relative;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	gap: 0 16px;
+	margin: 0;
+	padding: 0 0 14px 22px;
+}
+
+.cresta-cr-timeline__item::before {
+	content: "";
+	position: absolute;
+	top: 5px;
+	left: 0;
+	width: 10px;
+	height: 10px;
+	border: 2px solid #fff;
+	border-radius: 50%;
+	background: #a7aaad;
+	box-shadow: 0 0 0 1px #a7aaad;
+}
+
+.cresta-cr-timeline__item::after {
+	content: "";
+	position: absolute;
+	top: 19px;
+	bottom: 0;
+	left: 6px;
+	width: 2px;
+	background: #f0f0f1;
+}
+
+.cresta-cr-timeline__item:last-child {
+	padding-bottom: 0;
+}
+
+.cresta-cr-timeline__item:last-child::after {
+	display: none;
+}
+
+.cresta-cr-timeline__item--sent::before,
+.cresta-cr-timeline__item--clicked::before,
+.cresta-cr-timeline__item--restored::before {
+	background: var(--cresta-cr-accent);
+	box-shadow: 0 0 0 1px var(--cresta-cr-accent);
+}
+
+.cresta-cr-timeline__item--order_linked::before {
+	background: #00a32a;
+	box-shadow: 0 0 0 1px #00a32a;
+}
+
+.cresta-cr-timeline__item--send_failed::before {
+	background: #d63638;
+	box-shadow: 0 0 0 1px #d63638;
+}
+
+.cresta-cr-timeline__what {
+	font-weight: 600;
+}
+
+.cresta-cr-timeline__detail {
+	grid-column: 1;
+	color: #50575e;
+	overflow-wrap: anywhere;
+}
+
+.cresta-cr-timeline__when {
+	grid-row: 1;
+	grid-column: 2;
+	color: var(--cresta-cr-muted);
+	font-size: 12px;
+	white-space: nowrap;
+}
+
+/* Side box. */
+.cresta-cr-side__state {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 10px;
+	align-items: center;
+	margin: 0 0 12px;
+}
+
+.cresta-cr-side__state .cresta-cr-muted {
+	display: inline;
+}
+
+.cresta-cr-side__next {
+	margin: 0 0 14px;
+	padding: 8px 10px;
+	border-radius: 6px;
+	background: #f6f7f7;
+}
+
+.cresta-cr-details--side {
+	grid-template-columns: max-content minmax(0, 1fr);
+	margin-bottom: 16px;
+	font-size: 13px;
+}
+
+.cresta-cr-side__actions {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding-top: 14px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.cresta-cr-side__actions form {
+	margin: 0;
+}
+
+.cresta-cr-side__actions .button {
+	width: 100%;
+	text-align: center;
+}
+
+.cresta-cr-side__actions .button-link-delete {
+	margin-top: 4px;
+}
+
+/* Editors (sequence, email): panels on the left, side box with the buttons on the right. */
+.cresta-cr-intro {
+	max-width: 760px;
+	color: #50575e;
+}
+
+.cresta-cr-editor {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 280px;
+	gap: 20px;
+	align-items: start;
+	margin-top: 12px;
+}
+
+.cresta-cr-editor__main {
+	min-width: 0;
+	container-type: inline-size;
+}
+
+.cresta-cr-editor__side {
+	position: sticky;
+	top: 48px;
+}
+
+.cresta-cr-editor__side .cresta-cr-side {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.cresta-cr-editor__side .button {
+	width: 100%;
+	text-align: center;
+}
+
+.cresta-cr-editor__side .cresta-cr-muted {
+	margin-top: 4px;
+}
+
+.cresta-cr-side__summary {
+	margin: 0 0 6px;
+	font-weight: 600;
+}
+
+.cresta-cr-side__summary .cresta-cr-muted {
+	font-weight: 400;
+}
+
+/* A panel of a form: title and explanation on the left, fields on the right. */
+.cresta-cr-panel--form {
+	display: grid;
+	grid-template-columns: minmax(170px, 220px) minmax(0, 1fr);
+	gap: 8px 32px;
+	padding: 20px 24px;
+}
+
+.cresta-cr-panel--wide {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.cresta-cr-panel--wide .cresta-cr-panel__intro {
+	max-width: 760px;
+	margin-bottom: 8px;
+}
+
+.cresta-cr-panel__head h2 {
+	margin: 0 0 6px;
+	font-size: 14px;
+	line-height: 1.4;
+}
+
+.cresta-cr-panel__intro {
+	margin: 0;
+	color: var(--cresta-cr-muted);
+}
+
+.cresta-cr-panel__body {
+	min-width: 0;
+}
+
+.cresta-cr-panel__body > p:first-child {
+	margin-top: 0;
+}
+
+.cresta-cr-panel__body > p:last-child {
+	margin-bottom: 0;
+}
+
+.cresta-cr-panel .form-table {
+	margin-top: 0;
+}
+
+.cresta-cr-panel .form-table th,
+.cresta-cr-panel .form-table td {
+	padding-top: 8px;
+	padding-bottom: 8px;
+}
+
+.cresta-cr-panel .form-table th {
+	width: 120px;
+}
+
+.cresta-cr-panel .form-table tr:first-child th,
+.cresta-cr-panel .form-table tr:first-child td {
+	padding-top: 0;
+}
+
+.cresta-cr-panel .notice.inline {
+	margin: 0 0 12px;
+}
+
+.cresta-cr-choice {
+	display: block;
+	margin: 0 0 6px;
+}
+
+.cresta-cr-field-error {
+	margin: 6px 0 0;
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.cresta-cr [aria-invalid="true"] {
+	border-color: #d63638;
+	box-shadow: 0 0 0 1px #d63638;
+}
+
+.cresta-cr-warning {
+	display: block;
+	margin-top: 4px;
+	color: #8a4b00;
+	font-size: 12px;
+}
+
+/* Settings: fields of the exclusions. The selects of WooCommerce take the width of the field (set on the
+   field itself, which selectWoo reads), up to a readable line. */
+.cresta-cr .cresta-cr-amount {
+	width: 110px;
+}
+
+.cresta-cr .cresta-cr-select,
+.cresta-cr .cresta-cr-select + .select2-container {
+	max-width: 560px;
+}
+
+.cresta-cr .cresta-cr-select + .select2-container .select2-selection--multiple {
+	min-height: 36px;
+}
+
+.cresta-cr .cresta-cr-select + .select2-container .select2-search__field {
+	min-width: 220px;
+}
+
+.cresta-cr .cresta-cr-roles {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+	gap: 2px 16px;
+	max-width: 560px;
+}
+
+.cresta-cr .cresta-cr-roles label.cresta-cr-choice {
+	margin: 4px 0 !important;
+}
+
+/* The sequence: full width, the save bar at the bottom. */
+.cresta-cr-sequence {
+	max-width: 1180px;
+	margin-top: 12px;
+}
+
+.cresta-cr-sequence__main {
+	container-type: inline-size;
+}
+
+.cresta-cr-savebar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 20px;
+	align-items: center;
+	justify-content: space-between;
+	padding: 14px 24px;
+	border: 1px solid var(--cresta-cr-line);
+	border-radius: var(--cresta-cr-radius);
+	background: #fff;
+}
+
+.cresta-cr-savebar__summary {
+	margin: 0;
+	color: #50575e;
+}
+
+/* The emails of the sequence. */
+.cresta-cr-steps {
+	border-color: var(--cresta-cr-line);
+}
+
+.cresta-cr-steps td,
+.cresta-cr-steps th {
+	vertical-align: middle;
+}
+
+.cresta-cr-steps__name {
+	width: 90px;
+	white-space: nowrap;
+}
+
+.cresta-cr-steps__name .cresta-cr-status {
+	margin-top: 4px;
+}
+
+.cresta-cr .cresta-cr-steps__coupon {
+	width: 64px;
+	text-align: center;
+}
+
+.cresta-cr-steps__actions {
+	width: 210px;
+	white-space: nowrap;
+	text-align: right;
+}
+
+.cresta-cr-steps__actions .button-link {
+	margin-left: 10px;
+}
+
+.cresta-cr-steps tr.is-off td {
+	color: var(--cresta-cr-muted);
+}
+
+.cresta-cr-steps__add {
+	margin: 12px 0 0;
+}
+
+.cresta-cr-delay {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.cresta-cr-delay input {
+	width: 80px;
+}
+
+/* Variables of the texts. */
+.cresta-cr-variables {
+	margin-top: 10px;
+}
+
+.cresta-cr-variables summary {
+	color: var(--cresta-cr-accent);
+	cursor: pointer;
+}
+
+.cresta-cr-variables dl {
+	display: grid;
+	grid-template-columns: max-content minmax(0, 1fr);
+	gap: 4px 14px;
+	margin: 10px 0 0;
+}
+
+.cresta-cr-variables dd {
+	margin: 0;
+	color: #50575e;
+}
+
+/* Preview of an email. */
+.cresta-cr-preview__head {
+	margin: 10px 0 12px;
+}
+
+.cresta-cr-preview__frame {
+	display: block;
+	width: 100%;
+	height: 720px;
+	border: 1px solid var(--cresta-cr-line);
+	border-radius: 6px;
+	background: #f6f7f7;
+}
+
+/* Guided setup: the four steps on top, one card per step. */
+.cresta-cr-setup {
+	max-width: 820px;
+}
+
+.cresta-cr-setup__steps {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 14px 0 16px;
+	padding: 0;
+	list-style: none;
+	counter-reset: none;
+}
+
+.cresta-cr-setup__steps li {
+	display: inline-flex;
+	gap: 8px;
+	align-items: center;
+	margin: 0;
+	padding: 6px 12px 6px 6px;
+	border: 1px solid var(--cresta-cr-line);
+	border-radius: 999px;
+	background: #fff;
+	color: #50575e;
+}
+
+.cresta-cr-setup__steps a {
+	display: inline-flex;
+	gap: 8px;
+	align-items: center;
+	color: inherit;
+	text-decoration: none;
+}
+
+.cresta-cr-setup__number {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 22px;
+	height: 22px;
+	border-radius: 50%;
+	background: #f0f0f1;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.cresta-cr-setup__steps .is-current {
+	border-color: var(--cresta-cr-accent);
+	color: var(--cresta-cr-accent);
+	font-weight: 600;
+}
+
+.cresta-cr-setup__steps .is-current .cresta-cr-setup__number {
+	background: var(--cresta-cr-accent);
+	color: #fff;
+}
+
+.cresta-cr-setup__steps .is-done .cresta-cr-setup__number {
+	background: var(--cresta-cr-accent-soft);
+	color: var(--cresta-cr-accent);
+}
+
+.cresta-cr-setup__card {
+	padding: 24px 28px;
+	border: 1px solid var(--cresta-cr-line);
+	border-radius: var(--cresta-cr-radius);
+	background: #fff;
+}
+
+.cresta-cr-setup__card h2 {
+	margin: 0 0 6px;
+	font-size: 18px;
+}
+
+.cresta-cr-setup__card h3 {
+	margin: 22px 0 8px;
+	font-size: 14px;
+}
+
+.cresta-cr-setup__intro {
+	margin: 0 0 16px;
+	color: #50575e;
+}
+
+.cresta-cr-setup__card .notice.inline {
+	margin: 12px 0;
+}
+
+.cresta-cr-setup__card .form-table th {
+	width: 140px;
+}
+
+.cresta-cr-setup__nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 16px;
+	align-items: center;
+	justify-content: space-between;
+	margin-top: 24px;
+	padding-top: 16px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.cresta-cr-setup__nav a {
+	text-decoration: none;
+}
+
+.cresta-cr-setup__buttons {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+/* Privacy: the two choices, each with the checkout as the customer sees it. */
+.cresta-cr-setup__choices {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 12px;
+}
+
+.cresta-cr-setup__choice {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 14px 16px;
+	border: 1px solid var(--cresta-cr-line);
+	border-radius: var(--cresta-cr-radius);
+	cursor: pointer;
+}
+
+.cresta-cr-setup__choice:has(input:checked) {
+	border-color: var(--cresta-cr-accent);
+	box-shadow: 0 0 0 1px var(--cresta-cr-accent);
+	background: var(--cresta-cr-accent-soft);
+}
+
+.cresta-cr-setup__choice-title {
+	font-weight: 600;
+}
+
+.cresta-cr-setup__choice-text {
+	color: #50575e;
+}
+
+.cresta-cr-setup__mock {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin-top: 6px;
+	padding: 12px;
+	border-radius: 6px;
+	background: #fff;
+	box-shadow: inset 0 0 0 1px #f0f0f1;
+}
+
+.cresta-cr-setup__mock-field {
+	padding: 6px 8px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	color: #1d2327;
+}
+
+.cresta-cr-setup__mock-line {
+	color: #50575e;
+	font-size: 12px;
+}
+
+.cresta-cr-setup__mock-box {
+	display: inline-block;
+	width: 12px;
+	height: 12px;
+	border: 1px solid #8c8f94;
+	border-radius: 2px;
+	vertical-align: -2px;
+}
+
+/* Emails: how many, when, coupon. */
+.cresta-cr-setup__count {
+	margin: 0 0 12px;
+}
+
+.cresta-cr-setup__count a {
+	min-width: 18px;
+	text-align: center;
+}
+
+.cresta-cr-setup__emails {
+	margin: 12px 0 8px;
+}
+
+.cresta-cr .cresta-cr-setup__emails th,
+.cresta-cr .cresta-cr-setup__emails td {
+	vertical-align: middle;
+}
+
+.cresta-cr-setup__emails .cresta-cr-delay {
+	display: table-cell;
+}
+
+.cresta-cr-setup__emails .cresta-cr-delay input {
+	width: 70px;
+}
+
+.cresta-cr-setup__coupon {
+	width: 110px;
+	white-space: nowrap;
+}
+
+.cresta-cr-setup__coupon-fields {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 0;
+}
+
+.cresta-cr-setup__summary {
+	margin: 14px 0;
+}
+
+.cresta-cr-setup__next {
+	margin: 0 0 0 18px;
+	list-style: disc;
+	color: #50575e;
+}
+
+/* Narrow: the side box goes on top of the panels. */
+@media screen and (max-width: 1080px) {
+	.cresta-cr-card,
+	.cresta-cr-editor {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.cresta-cr-card__side,
+	.cresta-cr-editor__side {
+		position: static;
+		order: -1;
+	}
+}
+
+@container (max-width: 760px) {
+	.cresta-cr-panel--form {
+		grid-template-columns: minmax(0, 1fr);
+		padding: 16px;
+	}
+
+	.cresta-cr-panel .form-table th {
+		width: auto;
+	}
+
+	.cresta-cr-steps__actions {
+		width: auto;
+		white-space: normal;
+	}
+}
+
+@media screen and (max-width: 782px) {
+	.cresta-cr-header__nav {
+		flex-basis: 100%;
+		order: 3;
+	}
+
+	.cresta-cr-panel,
+	.cresta-cr-side {
+		padding: 14px 16px;
+	}
+
+	.cresta-cr-details {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0;
+	}
+
+	.cresta-cr-details dd {
+		margin-bottom: 8px;
+	}
+
+	.cresta-cr-timeline__item {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.cresta-cr-timeline__when {
+		grid-row: auto;
+		grid-column: 1;
+	}
+
+	.cresta-cr-lines__image {
+		display: none;
+	}
+}
+
+/* Invitations to the Pro (Cresta_CR_Admin_Pro): a badge, one sentence, a link. Hidden while the Pro is active. */
+.cresta-cr-pro-hint {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 12px;
+	align-items: baseline;
+	margin: 0 0 18px;
+	padding: 10px 14px;
+	border: 1px dashed var(--cresta-cr-line);
+	border-radius: var(--cresta-cr-radius);
+	background: #fff;
+	color: var(--cresta-cr-muted);
+}
+
+.cresta-cr-pro-hint--numbers {
+	border-style: solid;
+	border-left: 4px solid var(--cresta-cr-accent);
+	color: #1d2327;
+}
+
+.cresta-cr-pro-hint--plain {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+}
+
+.cresta-cr-sequence + .cresta-cr-pro-hint {
+	margin-top: 18px;
+}
+
+.cresta-cr-pro-badge {
+	flex: none;
+	padding: 0 8px;
+	border-radius: 999px;
+	background: var(--cresta-cr-accent-soft);
+	color: var(--cresta-cr-accent);
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 20px;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.cresta-cr-pro-hint__text {
+	flex: 1 1 260px;
+}
+
+.cresta-cr-pro-hint__links {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 4px 14px;
+}
+
+.cresta-cr-pro-hint__hide {
+	color: var(--cresta-cr-muted);
+}
+
+.cresta-cr-pro-list {
+	margin: 0 0 14px;
+}
+
+.cresta-cr-pro-list li {
+	margin-bottom: 6px;
+}

@@ -1,0 +1,2084 @@
+# Copyright (C) 2026 CrestaProject - Rizzo Andrea
+# This file is distributed under the same license as the CrestaProject Cart Recovery plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: CrestaProject Cart Recovery 1.0.1\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-26 08:39+0000\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Domain: crestaproject-cart-recovery\n"
+
+#. translators: %s: folder and file of the copy already active
+#: crestaproject-cart-recovery.php:33
+#, php-format
+msgid "CrestaProject Cart Recovery is waiting: another copy is already active (%s). Deactivate it, your carts and settings stay."
+msgstr ""
+
+#: crestaproject-cart-recovery.php:398
+msgid "CrestaProject Cart Recovery needs WooCommerce to be installed and active."
+msgstr ""
+
+#: crestaproject-cart-recovery.php:407 crestaproject-cart-recovery.php:416
+msgid "Cheatin&#8217; huh?"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:75 inc/class-cresta-cr-admin-settings.php:187 inc/class-cresta-cr-admin.php:787 inc/class-cresta-cr-privacy.php:276
+msgid "Products"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:76
+msgid "Value"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:77 inc/class-cresta-cr-privacy.php:269
+msgid "Status"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:78 inc/class-cresta-cr-admin.php:998 inc/class-cresta-cr-privacy.php:281
+msgid "Last activity"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:79
+msgid "Next"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:93 inc/class-cresta-cr-admin.php:871
+msgid "Customer"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:170
+msgid "All"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:196 inc/class-cresta-cr-admin-carts-table.php:242
+msgid "Exclude"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:197 inc/class-cresta-cr-admin-carts-table.php:244 inc/class-cresta-cr-admin-sequence.php:316 inc/class-cresta-cr-admin.php:1061
+msgid "Delete"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:208
+msgid "No carts match these filters."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:211
+msgid "No carts in this period."
+msgstr ""
+
+#. translators: %d: number of the cart
+#: inc/class-cresta-cr-admin-carts-table.php:225
+#, php-format
+msgid "Select cart #%d"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:238
+msgid "View"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:244 inc/class-cresta-cr-admin.php:1061
+msgid "Delete this cart and its history? This cannot be undone."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-carts-table.php:247 inc/class-cresta-cr-admin-dashboard.php:146 inc/class-cresta-cr-labels.php:98
+msgid "Personal data removed"
+msgstr ""
+
+#. translators: %d: number of other products
+#: inc/class-cresta-cr-admin-carts-table.php:278
+#, php-format
+msgid "+ %d more"
+msgid_plural "+ %d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: amount of the order
+#: inc/class-cresta-cr-admin-carts-table.php:293
+#, php-format
+msgid "Order: %s"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:63 inc/class-cresta-cr-admin-sequence.php:810 inc/class-cresta-cr-admin-setup.php:671 inc/class-cresta-cr-flows.php:128 inc/class-cresta-cr-flows.php:129
+msgid "Abandoned carts"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:93 inc/class-cresta-cr-admin.php:613
+msgid "Cart Recovery is off: no new cart is saved and no email goes out."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:95 inc/class-cresta-cr-admin.php:615
+msgid "Turn it on in the settings"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:98
+msgid "This site is not the live store: carts are saved and followed, but no email goes out to customers."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:102
+msgid "No carts yet. Carts show up here when a customer types their email at checkout and leaves without ordering."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:103
+msgid "Open Cart Recovery"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:114 inc/class-cresta-cr-admin.php:660
+msgctxt "indicator: number of carts"
+msgid "Abandoned"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:115 inc/class-cresta-cr-admin.php:670
+msgctxt "indicator: number of carts"
+msgid "Recovered"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:116 inc/class-cresta-cr-admin.php:677
+msgid "Recovery rate"
+msgstr ""
+
+#. translators: %d: number of days
+#: inc/class-cresta-cr-admin-dashboard.php:133
+#, php-format
+msgid "Carts saved in the last %d day."
+msgid_plural "Carts saved in the last %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:140
+msgid "Abandoned last"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:155 inc/class-cresta-cr-admin.php:751
+msgid "All carts"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-dashboard.php:157 inc/class-cresta-cr-admin-sequence.php:219 inc/class-cresta-cr-admin-sequence.php:501 inc/class-cresta-cr-admin.php:140 inc/class-cresta-cr-admin.php:539
+msgid "Sequence"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:88
+msgctxt "badge of a feature of the Pro"
+msgid "Pro"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:91
+msgid "Discover Cart Recovery Pro"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:91 inc/class-cresta-cr-admin-pro.php:120 inc/class-cresta-cr-admin.php:182
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:93
+msgid "Hide"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:109 inc/class-cresta-cr-admin.php:173
+msgctxt "badge of the PRO add-on"
+msgid "PRO"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:112
+msgctxt "badge of the free plugin"
+msgid "LITE"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:117
+msgid "Failed payment recovery, more sequences, smart coupons, dynamic content and more"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:119
+msgid "Upgrade to PRO"
+msgstr ""
+
+#. translators: 1: number of orders, 2: their value
+#: inc/class-cresta-cr-admin-pro.php:174
+#, php-format
+msgid "<strong>%1$s order was not paid</strong> in the last 30 days (%2$s): the payment failed or never came."
+msgid_plural "<strong>%1$s orders were not paid</strong> in the last 30 days (%2$s): the payment failed or never came."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-cresta-cr-admin-pro.php:177
+msgid "Pro sends their customers a reminder with a button to pay that same order, and counts the payments recovered apart."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:189
+msgid "More sequences, each for the carts that meet its conditions: value, products, new or returning customer, country, language."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:205
+msgid "Smart coupon"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:206
+msgid "A bigger discount at each email with the same code, an amount for each value of the cart, free shipping, only for who has not clicked a link yet."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:223
+msgid "Dynamic content"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:225
+msgid "The email shows a lower price, the last pieces left or products to go with the cart, only when they are true for that cart."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:246
+msgid "Quiet hours"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:246
+msgid "no reminder reaches your customers at night: one due then goes out in the morning."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:247
+msgid "Store alert"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:247
+msgid "an email to you when a big cart is abandoned, to call the customer."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:248
+msgid "Weekly summary"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:248
+msgid "every Monday, last week's carts, recoveries and revenue."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:249
+msgid "Early capture"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:249
+msgid "a small window asks for the email before checkout, so more carts can be reminded."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:251
+msgid "More with Pro"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:251
+msgid "Settings that Cart Recovery Pro adds to this page."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:259
+msgid "Also failed payment recovery, statistics for each email with CSV export, and more sequences."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-pro.php:272
+msgid "A payment that fails can get its own reminders, with a button to pay this same order."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:105
+msgid "Right after the abandonment"
+msgstr ""
+
+#. translators: %d: number of days
+#: inc/class-cresta-cr-admin-sequence.php:108
+#, php-format
+msgid "%d day after the abandonment"
+msgid_plural "%d days after the abandonment"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of hours
+#: inc/class-cresta-cr-admin-sequence.php:111
+#, php-format
+msgid "%d hour after the abandonment"
+msgid_plural "%d hours after the abandonment"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of minutes
+#: inc/class-cresta-cr-admin-sequence.php:114
+#, php-format
+msgid "%d minute after the abandonment"
+msgid_plural "%d minutes after the abandonment"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: minutes without activity
+#: inc/class-cresta-cr-admin-sequence.php:141
+#, php-format
+msgid "The emails an abandoned cart receives, in sending order. Delays count from the abandonment: %d minutes without activity in the cart. Customers who order, unsubscribe or empty the cart get nothing more."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:142
+msgid "Counted from the abandonment of the cart. The emails go out in the order of their delays."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:143 inc/class-cresta-cr-admin-setup.php:419
+msgid "after the abandonment"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:144
+msgid "The button restores the cart with one click. If the text has no {recovery_button}, it is added at the end."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:224
+msgid "This sequence no longer exists."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:231
+msgid "No sequence yet"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:232
+msgid "Start from three emails (1 hour, 24 hours and 3 days after the abandonment, the coupon in the last one): you can change everything afterwards."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:235
+msgid "Create the sequence"
+msgstr ""
+
+#. translators: %s: name of the group in String Translation
+#: inc/class-cresta-cr-admin-sequence.php:254
+#, php-format
+msgid "Multilingual store: translate the texts of these emails in WPML → String Translation, group \"%s\". Each customer gets them in the language of their cart; a text not translated goes out as written here."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:262 inc/class-cresta-cr-admin-sequence.php:348
+msgid "Save"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:264 inc/class-cresta-cr-admin-setup.php:268 inc/class-cresta-cr-admin-setup.php:483
+msgid "Emails"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:264
+msgid "Tick \"Coupon\" on the emails that carry it: one, more or all. The first ticked email creates the code; the next ones show the same code and its validity starts again."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:268 inc/class-cresta-cr-admin-sequence.php:503 inc/class-cresta-cr-admin-settings.php:286 inc/class-cresta-cr-admin.php:852 inc/class-cresta-cr-labels.php:125 inc/class-cresta-cr-privacy.php:270
+msgid "Email"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:269 inc/class-cresta-cr-admin-sequence.php:526
+msgid "When"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:270 inc/class-cresta-cr-admin-sequence.php:429 inc/class-cresta-cr-admin-sequence.php:589
+msgid "Subject"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:272 inc/class-cresta-cr-admin-sequence.php:549 inc/class-cresta-cr-admin-setup.php:422 inc/class-cresta-cr-admin-setup.php:490 inc/class-cresta-cr-admin.php:1037 inc/class-cresta-cr-privacy.php:284
+msgid "Coupon"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:274
+msgid "Actions"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:286
+msgid "Off"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:296
+msgid "The text shows the coupon, but this email does not carry it: the code would be empty."
+msgstr ""
+
+#. translators: %s: name of the email, such as "Email 2"
+#: inc/class-cresta-cr-admin-sequence.php:306
+#, php-format
+msgid "Include the coupon in %s"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:313
+msgid "Edit"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:314
+msgid "Duplicate"
+msgstr ""
+
+#. translators: %s: name of the email
+#: inc/class-cresta-cr-admin-sequence.php:316
+#, php-format
+msgid "Delete %s from the sequence?"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:324
+msgid "+ Add email"
+msgstr ""
+
+#. translators: %d: number of emails
+#: inc/class-cresta-cr-admin-sequence.php:336
+#, php-format
+msgid "%d email in the sequence"
+msgid_plural "%d emails in the sequence"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of emails switched on
+#: inc/class-cresta-cr-admin-sequence.php:339
+#, php-format
+msgid "%d is sent"
+msgid_plural "%d are sent"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of emails with the coupon
+#: inc/class-cresta-cr-admin-sequence.php:343
+#, php-format
+msgid "The coupon is in %d email"
+msgid_plural "The coupon is in %d emails"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-cresta-cr-admin-sequence.php:343 inc/class-cresta-cr-admin-setup.php:497
+msgid "No email carries the coupon"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:365
+msgid "Coupon of the sequence"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:365
+msgid "One coupon per cart, made when the first ticked email goes out: single use, only for the email of the cart."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:367
+msgid "No email carries the coupon: no coupon is made. Tick \"Coupon\" on an email to use it."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:372 inc/class-cresta-cr-admin-setup.php:431
+msgid "Discount"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:375 inc/class-cresta-cr-admin-setup.php:433
+msgid "Type of discount"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:377 inc/class-cresta-cr-admin-setup.php:435
+msgid "% off the cart"
+msgstr ""
+
+#. translators: %s: currency symbol
+#: inc/class-cresta-cr-admin-sequence.php:381 inc/class-cresta-cr-admin-setup.php:439
+#, php-format
+msgid "%s off the cart"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:388
+msgid "Valid for"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:391 inc/class-cresta-cr-admin-setup.php:445
+msgid "days from each email that shows it"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:395
+msgid "Limits"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:397
+msgid "Not on products on sale"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:398
+msgid "Not together with other coupons"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:425
+msgid "Subject and preview text"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:425
+msgid "The preview text is the line the mail app shows next to the subject. Both can use {customer_first_name}, {store_name} and {cart_total}."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:433
+msgid "Write a subject."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:438 inc/class-cresta-cr-admin-sequence.php:592
+msgid "Preview text"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:445
+msgid "Content"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:445
+msgid "Header, text and button of the email, inside the email design of WooCommerce. The unsubscribe line is always added at the bottom."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:449
+msgid "Header"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:453
+msgid "Text"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:468
+msgid "Variables you can use"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:479
+msgid "Button"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:504 inc/class-cresta-cr-admin-sequence.php:1090
+msgid "That email is no longer in the sequence."
+msgstr ""
+
+#. translators: 1: place of the email in the sequence, 2: number of emails
+#: inc/class-cresta-cr-admin-sequence.php:517
+#, php-format
+msgid "Email %1$d of %2$d"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:528 inc/class-cresta-cr-admin-setup.php:411
+msgid "Delay"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:530 inc/class-cresta-cr-admin-setup.php:413
+msgid "Unit"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:532 inc/class-cresta-cr-admin-setup.php:415
+msgid "minutes"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:533 inc/class-cresta-cr-admin-setup.php:416
+msgid "hours"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:534 inc/class-cresta-cr-admin-setup.php:417
+msgid "days"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:539
+msgid "Another email of the sequence has the same delay: choose a different one."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:541
+msgid "Send this email"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:549
+msgid "Type, amount and validity belong to the whole sequence."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:554
+msgid "Include the coupon in this email"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:569
+msgid "Change the coupon of the sequence"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:573
+msgid "The texts use {coupon_code}, {coupon_amount} or {coupon_expiry}, but this email does not carry the coupon: they would be empty. Tick the box or take them out."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:586
+msgid "Preview"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:600
+msgid "Preview of the email"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:605
+msgid "Save email"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:606
+msgid "Update the preview"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:607
+msgid "Send a test"
+msgstr ""
+
+#. translators: %s: email address of the administrator
+#: inc/class-cresta-cr-admin-sequence.php:611
+#, php-format
+msgid "The test goes to %s, with the texts as they are now, saved or not. Its links do not restore any cart."
+msgstr ""
+
+#. translators: 1: discount, such as "10%", 2: number of days
+#: inc/class-cresta-cr-admin-sequence.php:630
+#, php-format
+msgid "%1$s off, valid %2$d day from each email that shows it."
+msgid_plural "%1$s off, valid %2$d days from each email that shows it."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: prefix of the coupon codes made for abandoned carts, uppercase letters only (CART-AB12CD34).
+#: inc/class-cresta-cr-admin-sequence.php:684 inc/class-cresta-cr-coupons.php:215
+msgctxt "coupon code prefix"
+msgid "CART"
+msgstr ""
+
+#. translators: %d: number of the cart
+#: inc/class-cresta-cr-admin-sequence.php:713
+#, php-format
+msgid "With the products and the name of cart #%d, the most recent one. The links of the preview lead nowhere."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:753
+msgid "With an example cart made of products of your store. The links of the preview lead nowhere."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:763
+msgid "\"Hi Anna,\" or \"Hi,\" when the name is not known"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:764
+msgid "First name of the customer"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:765
+msgid "Table of the products, with pictures and prices"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:766
+msgid "Total of the products"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:767
+msgid "Button that restores the cart"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:768
+msgid "The restore link alone, for a link of your own"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:769
+msgid "Code of the coupon (only in emails with the coupon)"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:770
+msgid "Discount of the coupon, such as 10%"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:771
+msgid "Last day of the coupon"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:772
+msgid "Name of your store"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:773
+msgid "Unsubscribe link (already at the bottom of every email)"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:1020
+msgid "Preview updated with the texts as they are now: they are not saved yet."
+msgstr ""
+
+#. translators: %s: email address
+#: inc/class-cresta-cr-admin-sequence.php:1033
+#, php-format
+msgid "Test sent to %s."
+msgstr ""
+
+#. translators: %s: error of the mailer
+#: inc/class-cresta-cr-admin-sequence.php:1035 inc/class-cresta-cr-admin-setup.php:592
+#, php-format
+msgid "The test could not be sent: %s. Check the email settings of the site (an SMTP plugin helps)."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:1052
+msgid "The sequence needs at least one email that is sent."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:1058
+msgid "The email was not saved: check the fields marked below."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:1084
+msgid "Sequence created: three emails, the coupon in the last one. Change them as you like."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:1085
+msgid "Sequence saved. Carts already in the sequence follow the new settings from the next run."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:1086
+msgid "Email saved."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:1087
+msgid "Email added at the end of the sequence: write its texts and save."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:1088
+msgid "Email duplicated at the end of the sequence: change its delay and texts and save."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:1089
+msgid "Email deleted. Carts that already received it keep their place in the sequence."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-sequence.php:1091
+msgid "The sequence needs at least one email that is sent: nothing was changed."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:82 inc/class-cresta-cr-admin.php:248 inc/class-cresta-cr-admin.php:540
+msgid "Settings"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:107
+msgid "Cart Recovery is on."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:107
+msgid "Cart Recovery is off."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:108
+msgid "Save settings"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:123
+msgid "General"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:123
+msgid "When a cart counts as abandoned, where its link leads, when the plugin stops."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:127 inc/class-cresta-cr-admin.php:198 inc/class-cresta-cr-admin.php:199 inc/class-cresta-cr-admin.php:573 inc/class-cresta-cr-admin.php:577
+msgid "Cart Recovery"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:129
+msgid "Save the carts and send the reminders"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:130
+msgid "Off: nothing new is saved and no email goes out. The carts already saved keep their data and wait."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:134
+msgid "Abandoned after"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:134
+msgid "minutes without activity in the cart"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:137
+msgid "The link leads to"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:139
+msgid "Checkout: the customer pays at once (recommended)"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:140
+msgid "Cart: the customer can change it first"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:144
+msgid "Link valid for"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:144
+msgid "days from the last email"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:145
+msgid "Lost after"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:145
+msgid "days from the last email, when nothing was ordered"
+msgstr ""
+
+#. translators: %d: number of the order
+#: inc/class-cresta-cr-admin-settings.php:148 inc/class-cresta-cr-admin.php:466
+msgid "Waiting for payment"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:149
+msgid "minutes: an order still not paid then closes its cart as \"Order not paid\""
+msgstr ""
+
+#. translators: %d: minutes
+#: inc/class-cresta-cr-admin-settings.php:152
+#, php-format
+msgid "WooCommerce cancels unpaid orders after %d minutes (Hold stock): a similar time works well here."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:174
+msgid "Exclusions"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:174
+msgid "Carts that get no reminders, and customers whose cart is never saved."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:178
+msgid "Minimum value"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:183
+msgid "Carts worth less get no reminders. 0: every cart."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:189
+msgid "Search for a product…"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:199
+msgid "A cart with one of these products gets no reminders (gift cards, made-to-order products…)."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:203
+msgid "Categories"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:205
+msgid "Choose categories…"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:210
+msgid "Their subcategories too."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:214
+msgid "Roles"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:217
+msgid "Roles whose carts are never saved"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:222
+msgid "Logged-in users with these roles are never saved: you and your staff, while testing the store."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:226
+msgid "Emails and domains"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:230
+msgid "One per line: an address (anna@example.com) or a whole domain (@example.com). Never saved, never written to."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:246 inc/class-cresta-cr-admin-setup.php:267
+msgid "Privacy"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:246
+msgid "How customers are told under the email field at checkout. Ask your legal advisor which one fits your store."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:250 inc/class-cresta-cr-admin-setup.php:481
+msgid "At checkout"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:252
+msgid "Notice, with \"Don't remember me\": the cart is saved unless the customer says no"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:253
+msgid "Checkbox: the cart is saved only if the customer ticks it (fewer carts, the most careful choice)"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:257
+msgid "Text of the notice"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:260
+msgid "Empty: the text above, in the language of the store. \"Don't remember me\" follows it."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:264
+msgid "Text of the checkbox"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:267
+msgid "Empty: the text above, in the language of the store."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:272
+msgid "A suggested text for your privacy policy, that follows these settings, is in Settings → Privacy → Policy guide."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:273
+msgid "Open the policy guide"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:286
+msgid "The reminders use the email design and the sender of WooCommerce, unless you set a sender here."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:290 inc/class-cresta-cr-admin-setup.php:305
+msgid "Sender name"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:294 inc/class-cresta-cr-admin-setup.php:309
+msgid "Sender address"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:298
+msgid "Empty: the sender of the WooCommerce emails. Use an address of your domain, or the emails may end up in spam."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:302
+msgid "Opens"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:304
+msgid "Count the opened emails with an invisible image"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:305
+msgid "Only indicative: Apple Mail opens every email by itself, other apps block images. Off by default."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:320
+msgid "Advanced"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:320
+msgid "How long personal data is kept, the log, what happens when the plugin is deleted."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:323
+msgid "Keep personal data"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:323
+msgid "days after a cart closes; then email, name and phone are removed, the numbers stay"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:325 inc/class-cresta-cr-admin-setup.php:216 inc/class-cresta-cr-admin.php:543
+msgid "Guided setup"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:327
+msgid "Open the guided setup again"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:328
+msgid "Sender, privacy and emails in four steps. With the same number of emails, your texts stay."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:332
+msgid "Log"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:334
+msgid "Write what happens to the carts in the WooCommerce logs"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:336
+msgid "For support: carts by number, never an email. Errors are always written."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:337
+msgid "See the logs"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:342
+msgid "Deleting the plugin"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:344
+msgid "Also delete carts, history, sequence and settings"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:345
+msgid "Off: deleting and installing the plugin again keeps everything. Coupons already used and the notes on the orders always stay."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:413
+msgid "The settings were not saved: check the fields marked below."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:418
+msgid "Settings saved."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:421
+msgid "Cart Recovery is off: no cart is saved and no email goes out. Tick \"Save the carts and send the reminders\" to turn it on."
+msgstr ""
+
+#. translators: 1: smallest number, 2: largest number
+#: inc/class-cresta-cr-admin-settings.php:507
+#, php-format
+msgid "Write a whole number from %1$d to %2$d."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:512
+msgid "Write an amount, such as 20 or 19.90; 0 for every cart."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-settings.php:516 inc/class-cresta-cr-admin-setup.php:571
+msgid "This is not an email address."
+msgstr ""
+
+#. translators: %s: lines that are not emails or domains
+#: inc/class-cresta-cr-admin-settings.php:527
+#, php-format
+msgid "Not an email or a domain: %s"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:162
+msgid "CrestaProject Cart Recovery is waiting for its setup."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:163
+msgid "Four short steps: sender, privacy, emails, on. Until then no cart is saved."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:165 inc/class-cresta-cr-admin.php:603
+msgid "Start the setup"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:266 inc/class-cresta-cr-admin-setup.php:479
+msgid "Sender"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:269
+msgid "Turn on"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:296
+msgid "Who sends the reminders"
+msgstr ""
+
+#. translators: 1: sender name of WooCommerce, 2: sender address of WooCommerce
+#: inc/class-cresta-cr-admin-setup.php:300
+#, php-format
+msgid "The reminders use the email design of WooCommerce. Leave these empty to send them as %1$s <%2$s>, like the other emails of the store."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:319
+msgid "The emails of this site go through an SMTP service: good, reminders reach the inbox more often."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:321
+msgid "No SMTP plugin found. Emails sent straight from the server often end up in spam: an SMTP plugin, with the account of your email provider, fixes that. Send a test and look where it lands."
+msgstr ""
+
+#. translators: %s: email address of the administrator
+#: inc/class-cresta-cr-admin-setup.php:329
+#, php-format
+msgid "Send a test to %s"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:332 inc/class-cresta-cr-admin-setup.php:371 inc/class-cresta-cr-admin-setup.php:449
+msgid "Continue"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:347
+msgid "How customers are told"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:348
+msgid "A line under the email field at checkout says that the cart is saved. Ask your legal advisor which one fits your store; you can change it and its text in Settings."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:352
+msgid "Notice"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:353
+msgid "The cart is saved unless the customer clicks \"Don't remember me\"."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:361 inc/class-cresta-cr-admin-setup.php:482
+msgid "Checkbox"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:362
+msgid "The cart is saved only if the customer ticks the box: fewer carts, the most careful choice."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:370 inc/class-cresta-cr-admin-setup.php:448 inc/class-cresta-cr-admin-setup.php:515
+msgid "Back"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:388
+msgid "How many emails?"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:389
+msgid "Each email has its texts already written: a reminder first, help in between, a last reminder at the end. Delays count from the abandonment of the cart."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:390
+msgid "Number of emails"
+msgstr ""
+
+#. translators: %d: place of the email in the sequence
+#: inc/class-cresta-cr-admin-setup.php:407 inc/class-cresta-cr-admin-setup.php:472 inc/class-cresta-cr-labels.php:141
+#, php-format
+msgid "Email %d"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:428
+msgid "More than five emails, or other texts? Change everything later in Sequence."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:429
+msgid "The coupon"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:443
+msgid "valid for"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:477
+msgid "Ready to start"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:480 inc/class-cresta-cr-admin-setup.php:482 inc/class-cresta-cr-admin-setup.php:488
+msgid "Change"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:482
+msgid "Notice, with \"Don't remember me\""
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:486
+msgid "None yet"
+msgstr ""
+
+#. translators: 1: coupon in words, 2: emails that carry it
+#: inc/class-cresta-cr-admin-setup.php:496
+#, php-format
+msgid "%1$s In: %2$s."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:502
+msgid "What happens now"
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:504
+msgid "A cart is saved when a customer types their email at checkout."
+msgstr ""
+
+#. translators: %d: minutes without activity
+#: inc/class-cresta-cr-admin-setup.php:508
+#, php-format
+msgid "After %d minutes without activity it counts as abandoned; the emails follow at their delays."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:511
+msgid "An order, an unsubscription or an emptied cart stops the emails at once."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:512
+msgid "Carts, numbers and history are in Carts; texts in Sequence; everything else in Settings."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:516
+msgid "Turn on Cart Recovery"
+msgstr ""
+
+#. translators: %s: email address
+#: inc/class-cresta-cr-admin-setup.php:590
+#, php-format
+msgid "Test sent to %s: check that it arrived, and not in spam."
+msgstr ""
+
+#: inc/class-cresta-cr-admin-setup.php:645
+msgid "Each email needs its own delay, a whole number: two emails cannot leave at the same time."
+msgstr ""
+
+#. translators: %d: percentage of orders
+#: inc/class-cresta-cr-admin-setup.php:706
+#, php-format
+msgid "%d%% of your recent orders came on a later visit: many customers come back on their own. That is why the coupon is suggested only in the last email: the first ones remind, the last one convinces."
+msgstr ""
+
+#. translators: %d: percentage of orders
+#: inc/class-cresta-cr-admin-setup.php:710
+#, php-format
+msgid "Only %d%% of your recent orders came on a later visit: few customers come back on their own, so the reminders matter here. The coupon in the last email keeps the discount for those who need a push, without giving it to everyone."
+msgstr ""
+
+#. translators: %d: number of orders
+#: inc/class-cresta-cr-admin-setup.php:714
+#, php-format
+msgid "Only %d recent order says how many visits it took: too few to tell how many customers come back on their own. The standard delays and the coupon in the last email are a good start."
+msgid_plural "Only %d recent orders say how many visits they took: too few to tell how many customers come back on their own. The standard delays and the coupon in the last email are a good start."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-cresta-cr-admin-setup.php:716
+msgid "Your orders do not say yet how many visits they took (the order attribution of WooCommerce may be off, or blocked by the cookie banner). The standard delays and the coupon in the last email are a good start."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:131
+msgid "Abandoned cart recovery for WooCommerce: reminder emails, a one-click restore link and coupons where you choose, with honest numbers and privacy built in."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:136 inc/class-cresta-cr-admin.php:248 inc/class-cresta-cr-admin.php:538 inc/class-cresta-cr-admin.php:592
+msgid "Carts"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:161
+msgid "Cresta plugins"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:162
+msgid "Overview"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:163
+msgid "The CrestaProject plugins installed on this site, with their pages, add-ons and licenses."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:164
+msgid "Plugins"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:165
+msgid "Licenses"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:166
+msgid "The license keys of your PRO plugins. A license enables automatic updates and support; every feature keeps working without it."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:167
+msgid "No PRO plugin is active."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:168
+msgctxt "plugin status"
+msgid "Not active"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:169
+msgid "Activate"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:170
+msgid "Activate PRO"
+msgstr ""
+
+#. translators: %s: version number
+#: inc/class-cresta-cr-admin.php:172
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:174
+msgid "PRO installed, not active"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:175
+msgid "License active"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:176
+msgid "License not active"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:177
+msgid "License expired"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:178
+msgid "License disabled"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:179
+msgid "License not valid"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:180
+msgid "No activations left"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:181
+msgid "No license key"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:183
+msgid "No CrestaProject plugin is installed."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:184
+msgid "Activate it to see its pages here."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:252
+msgid "Get Pro"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:318
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: %s: time span, such as "3 hours"
+#: inc/class-cresta-cr-admin.php:440
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:440
+#, php-format
+msgid "in %s"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:466
+#, php-format
+msgid "Waiting for the payment of order #%d"
+msgstr ""
+
+#. translators: %s: time span, such as "in 20 minutes"
+#: inc/class-cresta-cr-admin.php:471
+#, php-format
+msgid "Abandoned %s"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:471
+msgid "Abandoned at the next run"
+msgstr ""
+
+#. translators: 1: name of the reminder, such as "Email 2", 2: time span, such as "in 3 hours"
+#: inc/class-cresta-cr-admin.php:478
+#, php-format
+msgid "%1$s %2$s"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:478
+#, php-format
+msgid "%s at the next run"
+msgstr ""
+
+#. translators: %s: time span, such as "in 5 days"
+#: inc/class-cresta-cr-admin.php:482
+#, php-format
+msgid "No reminder left: lost %s"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:482
+msgid "No reminder left"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:507
+msgid "A removed email"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:600
+msgid "No carts yet"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:601
+msgid "Carts show up here when a customer types their email at checkout and leaves without ordering."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:633
+msgid "Search by email"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:653
+msgid "Last 7 days"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:654
+msgid "Last 30 days"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:655
+msgid "Last 90 days"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:656
+msgid "All time"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:662
+msgid "Left without ordering"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:665
+msgid "Reminded"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:667
+msgid "Received at least one email"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:679
+msgid "Recovered out of reminded"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:682
+msgid "Returned on their own"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:684
+msgid "Ordered without the link or the coupon: not counted as recovered"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:703
+msgid "Period"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:722
+msgid "Carts saved in the period"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:745 inc/class-cresta-cr-privacy.php:268
+msgid "Cart"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:746 inc/class-cresta-cr-admin.php:1261
+msgid "That cart no longer exists."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:746
+msgid "Back to the carts"
+msgstr ""
+
+#. translators: %d: number of the cart
+#: inc/class-cresta-cr-admin.php:755
+#, php-format
+msgid "Cart #%d"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:789
+msgid "No products."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:820
+msgid "No longer in the store"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:830
+msgid "Cart total"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:853
+msgid "Name"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:854 inc/class-cresta-cr-privacy.php:273
+msgid "Phone"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:855 inc/class-cresta-cr-privacy.php:274
+msgid "Country"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:856 inc/class-cresta-cr-privacy.php:275
+msgid "Postcode"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:857
+msgid "Account"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:858 inc/class-cresta-cr-privacy.php:278
+msgid "Language"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:859
+msgid "Saved with"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:873
+msgid "The personal data of this cart was removed. What is left (products, amounts, dates) keeps the numbers true."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:896
+msgid "from the Checkout block"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:897
+msgid "from the classic checkout"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:898
+msgid "from the account of the customer"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:899
+msgid "when the consent box was ticked"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:903 inc/class-cresta-cr-privacy.php:286
+msgid "History"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:925
+msgid "not sent: the site is not the live store"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:942
+msgid "with the coupon"
+msgstr ""
+
+#. translators: %d: number of products
+#: inc/class-cresta-cr-admin.php:946
+#, php-format
+msgid "%d product no longer available"
+msgid_plural "%d products no longer available"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-cresta-cr-admin.php:954
+msgid "through the link"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:997
+msgid "Saved"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:999 inc/class-cresta-cr-labels.php:29 inc/class-cresta-cr-labels.php:87
+msgid "Abandoned"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1000 inc/class-cresta-cr-labels.php:96
+msgid "Closed"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1015
+msgid "Next:"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1026 inc/class-cresta-cr-privacy.php:285
+msgid "Order"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1041
+msgid "Restore link"
+msgstr ""
+
+#. translators: %s: date
+#: inc/class-cresta-cr-admin.php:1045 templates/emails/coupon.php:31
+#, php-format
+msgid "Valid until %s"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1045
+msgid "Expired"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1053
+msgid "Send the next reminder now"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1056
+msgid "Generate a new link"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1056
+msgid "The links in the emails already sent will stop working. Go on?"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1059
+msgid "Exclude from the reminders"
+msgstr ""
+
+#. translators: %d: number of the order
+#: inc/class-cresta-cr-admin.php:1100
+#, php-format
+msgid "Order #%d (deleted)"
+msgstr ""
+
+#. translators: %s: number of the order
+#: inc/class-cresta-cr-admin.php:1106
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1228
+msgid "Reminders to customers are switched off on this site by code (filter cresta_cr_can_send): carts are saved and followed, every reminder passes as skipped. Tests to your address still go out."
+msgstr ""
+
+#. translators: %s: environment type of the site, such as staging
+#: inc/class-cresta-cr-admin.php:1231
+#, php-format
+msgid "This site is not the live store (environment: %s), but reminders go to customers anyway (filter cresta_cr_can_send): make sure the emails of these carts are yours to write to."
+msgstr ""
+
+#. translators: %s: environment type of the site, such as staging
+#: inc/class-cresta-cr-admin.php:1234
+#, php-format
+msgid "This site is not the live store (environment: %s): Cart Recovery saves and follows carts, but sends no email to customers. Every reminder passes as skipped. Tests to your address still go out."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1250
+msgid "Cart Recovery is on: from now on carts are saved at checkout and the emails follow your sequence."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1251
+msgid "Cart excluded: it gets no more reminders."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1252
+msgid "Cart deleted."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1253
+msgid "New link generated: the links in the emails already sent no longer work. The next reminder carries the new one."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1254
+msgid "Reminder sent."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1255
+msgid "The reminder could not be sent: the error is in the history. The plugin tries again in an hour."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1256
+msgid "No reminder sent: the cart has just closed (the customer ordered, unsubscribed, or the products are no longer for sale)."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1257
+msgid "No reminder left to send for this cart."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1258
+msgid "The plugin is handling this cart right now: try again in a minute."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1259
+msgid "This cart cannot receive reminders now."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1260
+msgid "Not sent: this site is not the live store, so no email goes to customers."
+msgstr ""
+
+#: inc/class-cresta-cr-admin.php:1262
+msgid "The cart could not be changed: it may have closed meanwhile."
+msgstr ""
+
+#. translators: %d: number of carts
+#: inc/class-cresta-cr-admin.php:1264
+#, php-format
+msgid "%d cart excluded."
+msgid_plural "%d carts excluded."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of carts
+#: inc/class-cresta-cr-admin.php:1266
+#, php-format
+msgid "%d cart deleted."
+msgid_plural "%d carts deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-cresta-cr-capture.php:141
+msgid "Don't remember me"
+msgstr ""
+
+#: inc/class-cresta-cr-capture.php:142
+msgid "Done: we won't save your cart."
+msgstr ""
+
+#: inc/class-cresta-cr-capture.php:155
+msgid "We save your email and cart so we can remind you if you don't complete your order."
+msgstr ""
+
+#: inc/class-cresta-cr-capture.php:156
+msgid "Remind me about my cart by email if I don't complete my order"
+msgstr ""
+
+#. translators: %s: subject of the email
+#: inc/class-cresta-cr-channel-email.php:135
+#, php-format
+msgid "[Test] %s"
+msgstr ""
+
+#. translators: %d: number of the cart
+#: inc/class-cresta-cr-coupons.php:143
+#, php-format
+msgid "Cart Recovery: coupon of cart #%d"
+msgstr ""
+
+#: inc/class-cresta-cr-email-links.php:97
+msgid "This link is not valid."
+msgstr ""
+
+#. translators: %s: name of the store
+#: inc/class-cresta-cr-email-links.php:106
+#, php-format
+msgid "Done: you won't receive reminder emails from %s anymore."
+msgstr ""
+
+#. translators: %s: name of the store
+#: inc/class-cresta-cr-email-links.php:117
+#, php-format
+msgid "Stop the reminder emails about your cart at %s?"
+msgstr ""
+
+#: inc/class-cresta-cr-email-links.php:159
+msgid "Reminder emails"
+msgstr ""
+
+#: inc/class-cresta-cr-email-links.php:182 templates/emails/footer.php:22
+msgid "Unsubscribe"
+msgstr ""
+
+#: inc/class-cresta-cr-email-links.php:184
+msgid "Back to the store"
+msgstr ""
+
+#: inc/class-cresta-cr-email-texts.php:74
+msgid "Any questions about your order?"
+msgstr ""
+
+#: inc/class-cresta-cr-email-texts.php:75
+msgid "Reply to this email, we're happy to help."
+msgstr ""
+
+#: inc/class-cresta-cr-email-texts.php:76
+msgid "Can we help?"
+msgstr ""
+
+#. translators: keep the variables in braces as they are.
+#: inc/class-cresta-cr-email-texts.php:78
+msgid "<p>{greeting}</p><p>your cart is still saved. If something stopped you, such as a question about sizes, shipping or payment, reply to this email: we'll get back to you.</p><p>{cart_items}</p><p>{recovery_button}</p>"
+msgstr ""
+
+#: inc/class-cresta-cr-email-texts.php:79
+msgid "Back to my cart"
+msgstr ""
+
+#: inc/class-cresta-cr-email-texts.php:83
+msgid "Last reminder about your cart"
+msgstr ""
+
+#: inc/class-cresta-cr-email-texts.php:84
+msgid "This is the last email about your cart."
+msgstr ""
+
+#: inc/class-cresta-cr-email-texts.php:85
+msgid "Still thinking about it?"
+msgstr ""
+
+#. translators: keep the variables in braces as they are.
+#: inc/class-cresta-cr-email-texts.php:87
+msgid "<p>{greeting}</p><p>this is our last reminder about the products you left at {store_name}.</p><p>{cart_items}</p><p>{recovery_button}</p>"
+msgstr ""
+
+#: inc/class-cresta-cr-email-texts.php:88 inc/class-cresta-cr-email-texts.php:97 inc/class-cresta-cr-messages.php:193
+msgid "Complete your order"
+msgstr ""
+
+#: inc/class-cresta-cr-email-texts.php:92
+msgid "You left something in your cart"
+msgstr ""
+
+#: inc/class-cresta-cr-email-texts.php:93
+msgid "Your products are still waiting for you."
+msgstr ""
+
+#: inc/class-cresta-cr-email-texts.php:94
+msgid "Your cart is waiting"
+msgstr ""
+
+#. translators: keep the variables in braces as they are.
+#: inc/class-cresta-cr-email-texts.php:96
+msgid "<p>{greeting}</p><p>you left these products in your cart at {store_name}. We saved them for you, so you can pick up where you left off.</p><p>{cart_items}</p><p>{recovery_button}</p>"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:28
+msgid "Active"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:30
+msgid "Recovering"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:31
+msgid "Recovered"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:32
+msgid "Returned on its own"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:33
+msgid "Converted"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:34
+msgid "Order not paid"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:35
+msgid "Lost"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:36
+msgid "Excluded"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:50 inc/class-cresta-cr-labels.php:51 inc/class-cresta-cr-labels.php:97
+msgid "Unsubscribed"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:52
+msgid "\"Don't remember me\""
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:53
+msgid "Cart emptied"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:54
+msgid "Replaced by another cart"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:55
+msgid "Exclusion rule"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:56
+msgid "Excluded by the store"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:57
+msgid "Personal data erased"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:58
+msgid "Products no longer available"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:59
+msgid "Order deleted"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:86
+msgid "Cart saved"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:88
+msgid "Reminder sent"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:89
+msgid "Reminder not sent"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:90
+msgid "Reminder skipped"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:91
+msgid "Email opened"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:92
+msgid "Link clicked"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:93
+msgid "Cart restored"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:94
+msgid "Coupon created"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:95
+msgid "Order placed"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:99
+msgid "New restore link"
+msgstr ""
+
+#. translators: 1: name of the channel, such as SMS, 2: place of the message in the sequence
+#: inc/class-cresta-cr-labels.php:144
+#, php-format
+msgid "%1$s %2$d"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:156
+msgid "Notice under the email field"
+msgstr ""
+
+#: inc/class-cresta-cr-labels.php:157
+msgid "Consent given with the checkbox"
+msgstr ""
+
+#. translators: %s: first name of the customer
+#: inc/class-cresta-cr-messages.php:167
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#: inc/class-cresta-cr-messages.php:167
+msgid "Hi,"
+msgstr ""
+
+#: inc/class-cresta-cr-orders.php:344
+msgid "Recovered by CrestaProject Cart Recovery:"
+msgstr ""
+
+#. translators: %d: number of the cart
+#: inc/class-cresta-cr-orders.php:347
+#, php-format
+msgid "cart #%d"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:94 inc/class-cresta-cr-privacy.php:109 inc/class-cresta-cr-privacy.php:215
+msgid "CrestaProject Cart Recovery"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:135
+msgid "Saved carts"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:136
+msgid "Carts saved at checkout to send reminders about orders not completed (CrestaProject Cart Recovery)."
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:146
+msgid "Cart reminders"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:147
+msgid "Your choices about the reminders of abandoned carts (CrestaProject Cart Recovery)."
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:196
+msgid "CrestaProject Cart Recovery keeps this email on its do-not-contact list, as a code the address cannot be read back from, so that it never receives reminders again."
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:232
+msgid "When you type your email address at checkout and tick the box that allows it, we save the address together with the contents of your cart, so that we can remind you by email if you do not complete your order."
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:233
+msgid "When you type your email address at checkout, we save it together with the contents of your cart, so that we can remind you by email if you do not complete your order. A notice under the email field says so."
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:234
+msgid "With the cart we save the name, phone number, country and postcode you have already typed, the language of the site and the time of your visit. We do not save your IP address."
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:235
+msgid "If you do not complete the order, you may receive one or more emails with a link that puts your cart back as it was, and sometimes a discount code that only your email address can use. The reminders stop as soon as you place an order. Every email has a link to unsubscribe, and \"Don't remember me\" at checkout deletes the saved cart at once."
+msgstr ""
+
+#. translators: 1: days after the last reminder, 2: days after the cart is closed
+#: inc/class-cresta-cr-privacy.php:238
+#, php-format
+msgid "A cart with no order counts as closed %1$d days after the last reminder. %2$d days after a cart is closed, we remove from it your email address, name, phone number and the other personal details, and keep only anonymous data (products, amounts, dates) for our statistics."
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:242
+msgid "If you unsubscribe or choose \"Don't remember me\", we keep a code computed from your email address, not the address itself, so that we never contact you again about a cart."
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:243
+msgid "You can ask us for a copy of these data or for their erasure, as for the other personal data we hold."
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:246
+msgid "CrestaProject Cart Recovery saves the email address and the cart of customers who start the checkout without completing the order, to send them reminders. The suggested text below follows your current settings: update your policy when you change them, and check it with your legal advisor."
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:247
+msgid "Suggested text:"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:271
+msgid "First name"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:272
+msgid "Last name"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:277
+msgid "Total"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:279
+msgid "How it was saved"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:280
+msgid "Saved on"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:282
+msgid "Abandoned on"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:283
+msgid "Closed on"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:360
+msgid "No reminders"
+msgstr ""
+
+#. translators: 1: date, 2: the reason, such as Unsubscribed
+#: inc/class-cresta-cr-privacy.php:363
+#, php-format
+msgid "Since %1$s (%2$s)"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:371
+msgid "Consent to save the cart"
+msgstr ""
+
+#: inc/class-cresta-cr-privacy.php:372
+msgid "Given with your account"
+msgstr ""
+
+#: inc/class-cresta-cr-recovery.php:103
+msgid "This link is not valid or has expired."
+msgstr ""
+
+#: inc/class-cresta-cr-recovery.php:109
+msgid "This order has already been completed."
+msgstr ""
+
+#: inc/class-cresta-cr-recovery.php:134
+msgid "The products of your cart are no longer available."
+msgstr ""
+
+#: inc/class-cresta-cr-recovery.php:136
+msgid "We restored your cart and applied your discount."
+msgstr ""
+
+#: inc/class-cresta-cr-recovery.php:136
+msgid "We restored your cart."
+msgstr ""
+
+#. translators: %s: names of the products, separated by commas
+#: inc/class-cresta-cr-recovery.php:139
+#, php-format
+msgid "No longer available: %s."
+msgstr ""
+
+#: inc/class-cresta-cr-recovery.php:143
+msgid "This email belongs to an account: log in to see your details and orders."
+msgstr ""
+
+#: templates/emails/cart-items.php:40
+msgid "Subtotal"
+msgstr ""
+
+#. translators: %s: discount, such as "10%" or "5,00 €"
+#: templates/emails/coupon.php:23
+#, php-format
+msgid "Your discount: %s"
+msgstr ""
+
+#. translators: %s: name of the store
+#: templates/emails/footer.php:20
+#, php-format
+msgid "You received this email because you left a cart at %s."
+msgstr ""
